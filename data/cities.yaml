@@ -1024,3 +1024,214 @@
         location: { lon: 2.1895, lat: 48.8284 }
         areas: [Hauts-de-Seine]
         exactCity: Ville d'Avray
+
+- id: luxembourg
+  name: Luxembourg
+  cities:
+      - id: luxembourg
+        name: Luxembourg
+        icon: { source: material, name: euro } # Institutions européennes du Kirchberg
+        location: { lon: 6.1296, lat: 49.6116 }
+        areas:
+            # Luxembourg-Ville
+            - AGORA
+            - AL
+            - CDI-LUX
+            - CGE-BLUMM-EIGT
+            - CGE-CONSERVATOIRE
+            - CGE-FOODTRUCK
+            - CGE-FORUM
+            - CGE-PISCINE
+            - CSAE-KIRCH
+            - CSAE-WEIM
+            - CTSA-BON
+            - CTSA-CES
+            - CTSA-LUX
+            - CTSA-WEI
+            - ECG
+            - EDOU-HAMM
+            - EISS
+            - ENAD-MERCATOR
+            - EPOL-FIN
+            - EPOL-VER
+            - INLL
+            - ISML
+            - LAM-SD
+            - LAM-SL
+            - LAML
+            - LGL
+            - LGL-HALL
+            - LML
+            - LMRL
+            - LRSL
+            - LTB
+            - LTC-K
+            - LTC-P
+            - LTPS-BARBLE
+            - SL-INS
+            - UDL-CKB
+            - UPK
+            # Strassen
+            - CDM-STR
+            - CL-STR
+            - ENSA-STR
+            # Bertrange
+            - CDV
+            - CTSA-BER
+            # Leudelange
+            - CTSA-LEU
+            # Sandweiler (Um Weier)
+            - LML-UW
+            # Itzig (Hesperange)
+            - CSAE-IZIG
+            # Roeser
+            - CDI-ROE
+      - id: esch.sur.alzette
+        name: Esch-sur-Alzette
+        icon: { source: mdi, name: pickaxe } # Bassin minier (Minett)
+        location: { lon: 5.9806, lat: 49.4958 }
+        areas:
+            - CNFPC-ESC
+            - EIDE-E
+            - LGE
+            - LGK
+            - LHCE
+            - LTL
+            # Schifflange (annexe de l'EIDE Esch)
+            - EIDE-E-SCHIFF
+            # Mondercange
+            - CTSA-MON
+      - id: belval
+        name: Belval
+        icon: { source: material, name: factory } # Hauts fourneaux
+        location: { lon: 5.9486, lat: 49.5025 }
+        areas:
+            - CDI-ESC
+            - CNFPC-BEL
+            - UDL-CBV-FC
+            - UDL-CBV-FH
+            - UDL-CBV-FL
+            - UDL-CBV-FZ
+            - UDL-CBV-TRB1
+            - UDL-CBV-TRF
+            # Belvaux
+            - CDI-BEL
+            - CTSA-BEL
+            - LBV
+      - id: differdange
+        name: Differdange
+        icon: { source: material, name: science } # Science Center Luxembourg
+        location: { lon: 5.8914, lat: 49.5242 }
+        areas: [EIDE-D, EIDE-D-FUNI, SCL]
+      - id: dudelange
+        name: Dudelange
+        icon: { source: material, name: cell_tower } # Émetteur de Dudelange
+        location: { lon: 6.0875, lat: 49.4806 }
+        areas:
+            - LNB
+            - LNB-A
+            - CL-DUD
+            # Kayl
+            - SEA-KAYL
+      - id: petange
+        name: Pétange
+        icon: { source: material, name: train } # Train 1900 (train à vapeur)
+        location: { lon: 5.8806, lat: 49.5583 }
+        areas: [LMA, LMA-JENKER]
+      - id: bascharage
+        name: Bascharage
+        icon: { source: mdi, name: beer } # Brasserie nationale (Bofferding)
+        location: { lon: 5.91, lat: 49.5717 }
+        areas: [ENSA-BAS]
+      - id: mamer
+        name: Mamer
+        icon: { source: mdi, name: pillar } # Vestiges du vicus romain
+        location: { lon: 6.0233, lat: 49.6275 }
+        areas: [LJBM]
+      - id: walferdange
+        name: Walferdange
+        icon: { source: material, name: castle } # Château de Walferdange
+        location: { lon: 6.1306, lat: 49.6631 }
+        areas: [EDUPOLE, CDI-WALF]
+      - id: mondorf.les.bains
+        name: Mondorf-les-Bains
+        icon: { source: material, name: spa } # Station thermale
+        location: { lon: 6.2814, lat: 49.5056 }
+        areas: [EIMLB]
+      # Sans restaurant
+      # - id: perl
+      #   name: Perl
+      #   icon: { source: material, name: handshake } # Accords de Schengen (de l'autre côté de la Moselle)
+      #   location: { lon: 6.3833, lat: 49.4719 }
+      #   areas: [DLSL-PERL]
+      - id: grevenmacher
+        name: Grevenmacher
+        icon: { source: mdi, name: fruit-grapes } # Vignoble de la Moselle
+        location: { lon: 6.4408, lat: 49.6806 }
+        areas: [MLG]
+      - id: junglinster
+        name: Junglinster
+        icon: { source: material, name: radio } # Émetteur grandes ondes de RTL
+        location: { lon: 6.2531, lat: 49.7161 }
+        areas: [LLIS]
+      - id: echternach
+        name: Echternach
+        icon: { source: material, name: church } # Basilique Saint-Willibrord
+        location: { lon: 6.4214, lat: 49.8114 }
+        areas: [CDI-ECH-CF, CDI-ECH-IC, CTSA-ECH, LCE]
+      - id: mersch
+        name: Mersch
+        icon: { source: material, name: my_location } # Centre géographique du pays
+        location: { lon: 6.1061, lat: 49.7489 }
+        areas:
+            - EIMAB-I
+            - EIMAB-II
+            # Brouch, Buschdorf
+            - CL-BRO
+            - CSAE-BUSCH
+      - id: roodt.syr
+        name: Roodt-Syr
+        icon: { source: mdi, name: satellite-variant } # SES (château de Betzdorf, même commune)
+        location: { lon: 6.3014, lat: 49.6667 }
+        areas: [CDI-ROO, CDM-ROO, CSAE-ROO, CTSA-ROO]
+      - id: redange
+        name: Redange
+        icon: { source: material, name: water } # L'Attert
+        location: { lon: 5.8889, lat: 49.7647 }
+        areas: [ALR, ODS]
+      - id: ettelbruck
+        name: Ettelbruck
+        icon: { source: mdi, name: tank } # Monument et musée Patton
+        location: { lon: 6.1042, lat: 49.8475 }
+        areas: [LTETT, LTETT-A, ENSA-ETT, CDI-WAR]
+      - id: diekirch
+        name: Diekirch
+        icon: { source: material, name: sports_bar } # Brasserie de Diekirch
+        location: { lon: 6.1597, lat: 49.8681 }
+        areas:
+            - LCD-AB
+            - LCD-NB
+            - NOSL
+            # Gilsdorf
+            - LTA
+            - CTSA-GIL
+      - id: heiderscheid
+        name: Heiderscheid
+        icon: { source: material, name: forest } # Ardennes luxembourgeoises (Éislek)
+        location: { lon: 5.9933, lat: 49.8775 }
+        areas: [CDM-HEI]
+      - id: harlange
+        name: Harlange
+        icon: { source: material, name: sailing } # Lac de la Haute-Sûre
+        location: { lon: 5.7883, lat: 49.9306 }
+        areas: [CTSA-HAR]
+      - id: wiltz
+        name: Wiltz
+        icon: { source: material, name: theater_comedy } # Festival de Wiltz
+        location: { lon: 5.9322, lat: 49.9661 }
+        areas: [LN]
+      - id: clervaux
+        name: Clervaux
+        icon: { source: material, name: photo_camera } # The Family of Man (Edward Steichen)
+        location: { lon: 6.0275, lat: 50.0547 }
+        areas: [CDI-CLE, LESC]
